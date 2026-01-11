@@ -1,0 +1,48 @@
+.benefits {
+  border: 0.5px solid #e6e6e6;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  margin-bottom: 120px;
+}
+
+.benefits__content {
+  display: flex;
+}
+
+.benefit__wrap {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-right: 0.5px solid #e6e6e6;
+}
+
+.benefit__img-wrap {
+  position: relative;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.benefit__bg {
+  position: absolute;
+  width: 68px;
+  height: 44px;
+  background: #aed7f9;
+  transform: rotate(45deg);
+  top: 35px;
+  left: 0px;
+  z-index: 1;
+}
+
+.benefits__img {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 24px;
+}
+
+.benefits__text {
+  color: $text-color;
+  font-family: "Outfit";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 160%;
+}

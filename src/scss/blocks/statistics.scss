@@ -1,0 +1,59 @@
+.statistics {
+  background-image: url("../img/timer-bg.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  min-height: 515px;
+  margin-bottom: 120px;
+}
+
+.statistics__wrap-number {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 160px;
+}
+
+.statistics__list {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-top: 160px;
+}
+
+.statistics__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.statistics__number {
+  font-family: "Oswald";
+  font-size: 80px;
+  font-weight: 700;
+  line-height: 140%;
+  letter-spacing: 6px;
+  color: transparent;
+  -webkit-text-stroke: 1px #fff;
+  margin-bottom: 30px;
+
+  &::after {
+    display: block;
+    content: "";
+    width: 105px;
+    height: 1px;
+    background-color: #fff;
+    margin: 30px auto 0;
+  }
+}
+
+.statistics__label {
+  color: #fff;
+  font-family: "Oswald";
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 120%;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}

@@ -1,0 +1,69 @@
+@import "fonts";
+@import "vars.scss";
+@import "reset.scss";
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-main;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1164px;
+  margin: 0 auto;
+}
+
+.section-title__eyebrow {
+  display: block;
+  font-family: "Satisfy";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 120%;
+  text-align: center;
+  color: $accent-color;
+  margin-bottom: 16px;
+}
+.section-title__main {
+  font-family: "Oswald";
+  font-size: 42px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 140%;
+  text-align: center;
+  margin-bottom: 88px;
+  position: relative;
+}
+
+.section-title__main::after {
+  content: "";
+  display: block;
+  width: 140px;
+  height: 2px;
+  background-color: #464646;
+  margin: 30px auto 0;
+}
+
+@import "blocks/headers.scss";
+@import "blocks/welcome.scss";
+@import "blocks/about.scss";
+@import "blocks/benefits.scss";
+@import "blocks/offer.scss";
+@import "blocks/statistics.scss";
+@import "blocks/posts.scss";
+@import "blocks/tours.scss";
+@import "blocks/promo.scss";

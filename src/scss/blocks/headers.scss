@@ -1,0 +1,98 @@
+.header {
+  position: relative;
+  z-index: 20;
+  height: 85px;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 40px;
+  border-bottom: 0.5px solid #fff;
+  padding-bottom: 25px;
+}
+
+.header__logo {
+  height: 50px;
+  width: 150px;
+
+  img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+  }
+}
+
+.header__menu {
+  display: flex;
+  align-items: center;
+}
+
+.header__menu-item {
+  margin-right: 60px;
+
+  &:last-child {
+    margin-right: 0;
+  }
+}
+
+.header__menu-link {
+  font-family: "Oswald";
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 1px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  justify-content: flex-end;
+  width: 140px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.header__search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 4px 8px;
+  transition: all 0.3s ease;
+
+  &.active {
+    .header__search-input {
+      width: 120px;
+      opacity: 1;
+    }
+  }
+}
+
+.header__search-input {
+  font-family: "Oswald";
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 14px;
+  padding: 6px;
+  width: 0;
+  opacity: 0;
+  outline: none;
+  transition: width 0.3s ease, opacity 0.3s ease;
+
+  &::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+  }
+}
+
+.header__search-btn {
+  background-color: transparent;
+  border: none;
+}
